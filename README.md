@@ -114,18 +114,6 @@ The camera should identify the classes and control the RGB LED through MQTT.
 
 The live camera window displays the detected class and the elapsed seconds since the other class last appeared.
 
-🔗 Project Links
-
-- GitHub Repository: [Add your repository URL]
-- Wokwi Simulation: [Add your Wokwi project URL]
-- ML Model Accuracy: [Add your actual validation accuracy]
-
-👥 Team Information
-
-- Team Name: [Enter team name]
-- Roll Number: [Enter roll number]
-- Project: Week 5 – Card 5: Mood Light
-
 📝 Conclusion
 
 Mood Light demonstrates the integration of machine learning, computer vision and IoT. It uses camera-based class recognition and MQTT communication to control an RGB LED dynamically, including a special white-light effect when both classes are detected within the specified time interval.
